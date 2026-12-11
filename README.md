@@ -1,4 +1,4 @@
-project name: coffee-shop
+# Coffee Shop (273372)
 
 author: ภัทรพงศ์ บุญสิง 67314650
 
